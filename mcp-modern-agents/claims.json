@@ -1,0 +1,12 @@
+[
+  {
+    "amount": 38.0,
+    "currency": "EUR",
+    "description": "Taxi from Lisbon airport to the hotel"
+  },
+  {
+    "amount": 55.0,
+    "currency": "EUR",
+    "description": "Taxi from Lisbon airport to hotel"
+  }
+]

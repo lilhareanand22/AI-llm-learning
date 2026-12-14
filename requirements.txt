@@ -21,3 +21,4 @@ for opena ai
 - pip install unstructured
 11. how to use chain prompt
    .pip install selenium
+lumora-ai
